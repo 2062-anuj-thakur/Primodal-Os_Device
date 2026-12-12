@@ -1,0 +1,2 @@
+ro.config.hw_allow_rounded_ui=false
+persist.sys.dalvik.vm.lib.2=libart

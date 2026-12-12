@@ -1,0 +1,3 @@
+add_lunch_combo primodal_x86_64-eng
+add_lunch_combo primodal_x86_64-userdebug
+add_lunch_combo primodal_x86_64-user
